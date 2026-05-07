@@ -1,0 +1,14 @@
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\models\Address.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\models\User.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\pages\login\LoginPage.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\runners\CucumberTestRunner.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\stepdefinitions\hooks\Hooks.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\stepdefinitions\steps\LoginSteps.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\ConfigLoader.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\DataIndexManager.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\DataIterator.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\JsonDataReader.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\ScenarioDataProvider.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\ScenarioExecutionPlanner.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\TagParser.java
+D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\src\test\java\com\playwright\saucedemo\utilities\TestContext.java

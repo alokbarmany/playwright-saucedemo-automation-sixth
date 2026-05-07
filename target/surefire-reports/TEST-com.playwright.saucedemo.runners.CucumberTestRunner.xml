@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.playwright.saucedemo.runners.CucumberTestRunner" time="25.838" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\target\test-classes;D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\target\classes;C:\Users\alokb\.m2\repository\com\microsoft\playwright\playwright\1.48.0\playwright-1.48.0.jar;C:\Users\alokb\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\alokb\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\alokb\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\alokb\.m2\repository\com\microsoft\playwright\driver\1.48.0\driver-1.48.0.jar;C:\Users\alokb\.m2\repository\com\microsoft\playwright\driver-bundle\1.48.0\driver-bundle-1.48.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-java\7.21.1\cucumber-java-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-core\7.21.1\cucumber-core-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-gherkin\7.21.1\cucumber-gherkin-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.21.1\cucumber-gherkin-messages-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\gherkin\31.0.0\gherkin-31.0.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\messages\27.2.0\messages-27.2.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\testng-xml-formatter\0.3.1\testng-xml-formatter-0.3.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\datatable\7.21.1\datatable-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-plugin\7.21.1\cucumber-plugin-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\docstring\7.21.1\docstring-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\html-formatter\21.9.0\html-formatter-21.9.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\junit-xml-formatter\0.7.1\junit-xml-formatter-0.7.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\alokb\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-testng\7.21.1\cucumber-testng-7.21.1.jar;C:\Users\alokb\.m2\repository\org\assertj\assertj-core\3.26.3\assertj-core-3.26.3.jar;C:\Users\alokb\.m2\repository\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;C:\Users\alokb\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\alokb\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\alokb\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\alokb\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\alokb\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.0\jackson-databind-2.17.0.jar;C:\Users\alokb\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.0\jackson-annotations-2.17.0.jar;C:\Users\alokb\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.0\jackson-core-2.17.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/New_York"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25.0.3\bin"/>
+    <property name="sun.java.command" value="C:\Users\alokb\AppData\Local\Temp\surefire10961625670011186503\surefirebooter-20260506215958072_3.jar C:\Users\alokb\AppData\Local\Temp\surefire10961625670011186503 2026-05-06T21-59-57_789-jvmRun1 surefire-20260506215958072_1tmp surefire_0-20260506215958072_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\target\test-classes;D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth\target\classes;C:\Users\alokb\.m2\repository\com\microsoft\playwright\playwright\1.48.0\playwright-1.48.0.jar;C:\Users\alokb\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\alokb\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\alokb\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\alokb\.m2\repository\com\microsoft\playwright\driver\1.48.0\driver-1.48.0.jar;C:\Users\alokb\.m2\repository\com\microsoft\playwright\driver-bundle\1.48.0\driver-bundle-1.48.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-java\7.21.1\cucumber-java-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-core\7.21.1\cucumber-core-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-gherkin\7.21.1\cucumber-gherkin-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.21.1\cucumber-gherkin-messages-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\gherkin\31.0.0\gherkin-31.0.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\messages\27.2.0\messages-27.2.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\testng-xml-formatter\0.3.1\testng-xml-formatter-0.3.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\datatable\7.21.1\datatable-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-plugin\7.21.1\cucumber-plugin-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\docstring\7.21.1\docstring-7.21.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\html-formatter\21.9.0\html-formatter-21.9.0.jar;C:\Users\alokb\.m2\repository\io\cucumber\junit-xml-formatter\0.7.1\junit-xml-formatter-0.7.1.jar;C:\Users\alokb\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\alokb\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\alokb\.m2\repository\io\cucumber\cucumber-testng\7.21.1\cucumber-testng-7.21.1.jar;C:\Users\alokb\.m2\repository\org\assertj\assertj-core\3.26.3\assertj-core-3.26.3.jar;C:\Users\alokb\.m2\repository\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;C:\Users\alokb\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\alokb\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\alokb\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\alokb\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\alokb\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.0\jackson-databind-2.17.0.jar;C:\Users\alokb\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.0\jackson-annotations-2.17.0.jar;C:\Users\alokb\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.0\jackson-core-2.17.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\alokb"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25.0.3"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\alokb\AppData\Local\Temp\surefire10961625670011186503\surefirebooter-20260506215958072_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.3+9-LTS-195"/>
+    <property name="user.name" value="alokb"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\alokb\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\alokb\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.3"/>
+    <property name="user.dir" value="D:\source\repositories\placeholder\playwright-saucedemo-automation-sixth"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="env" value="dev"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25.0.3\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\alokb\AppData\Roaming\Code - Insiders\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\alokb\AppData\Roaming\Code - Insiders\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files (x86)\Microsoft\Edge\Application;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Groovy\bin;C:\Program Files\Jenkins;D:\Java-Selenium\Tools\gradle-7.0.2\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-25.0.3\bin;D:\Tools\apache-maven-3.9.15\bin;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Liquid Technologies\Liquid Studio\XmlDataBinder21\Redist21\cpp\win32\bin;C:\Program Files\Liquid Technologies\Liquid Studio\XmlDataBinder21\Redist21\cpp\win64\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Azure Data Studio\bin;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\nodejs\;D:\Tools\allure-2.39.0\allure-2.39.0\bin;C:\Users\alokb\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\alokb\AppData\Local\Programs\Python\Python313\;C:\Users\alokb\AppData\Local\Programs\Python\Launcher\;C:\Users\alokb\.local\bin;C:\Users\alokb\AppData\Local\Microsoft\WindowsApps;D:\Java-Selenium\Tools\gradle-7.0.2\bin;D:\Tools\maven-mvnd-1.0.3-windows-amd64\bin;C:\Users\alokb\.dotnet\tools;C:\Users\alokb\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\Azure Data Studio\bin;C:\Users\alokb\AppData\Roaming\npm;D:\Tools\apache-maven-3.9.15\bin;D:\Tools\maven-mvnd-1.0.3-windows-amd64\mvn\bin;C:\Program Files\Java\jdk-25.0.3\bin;D:\Tools\apache-maven-3.9.15\bin;D:\Tools\maven-mvnd-1.0.3-windows-amd64\mvn\bin\bin;D:\Tools\allure-2.39.0\allure-2.39.0\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.3+9-LTS-195"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Login with all valid credentials from JSON file&quot;, &quot;User login on SauceDemo&quot;](1)" classname="com.playwright.saucedemo.runners.CucumberTestRunner" time="23.915">
+    <system-out><![CDATA[✓ Loaded: env/application.properties
+✓ Loaded: env/dev/env.properties
+
+========== Configuration Loaded ==========
+Environment: dev
+Base URL: https://www.saucedemo.com/
+Browser: chromium
+Headless: false
+==========================================
+
+
+========== Scenario User Selection ==========
+Scenario: Login with all valid credentials from JSON file
+Data file: env/dev/data/loginData.json
+Selector: default:first
+User indexes: [1]
+Runs planned: 1
+============================================
+
+
+@login @valid_login_from_json @dataFile:env/{env}/data/loginData.json
+Scenario: Login with all valid credentials from JSON file                        &amp#27;[90m# src/test/resources/feature/login.feature:8&amp#27;[0m
+
+========== Scenario Tags ==========
+Scenario: Login with all valid credentials from JSON file
+Tags: [@login, @valid_login_from_json, @dataFile:env/{env}/data/loginData.json]
+==================================
+
+✓ Data file path set: env/dev/data/loginData.json
+✓ Selected user index: 1
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the SauceDemo login page&amp#27;[0m                                  &amp#27;[90m# com.playwright.saucedemo.stepdefinitions.steps.LoginSteps.the_user_is_on_the_SauceDemo_login_page()&amp#27;[0m
+
+========== Credentials from JSON ==========
+Username: standard_user
+Password: secret_sauce
+==========================================
+
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user logs in with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"${username}"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"${password}"&amp#27;[0m   &amp#27;[90m# com.playwright.saucedemo.stepdefinitions.steps.LoginSteps.the_user_logs_in_with_username_and_password(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32muser should see the dashboard header text &amp#27;[0m&amp#27;[32m&amp#27;[1m"Products"&amp#27;[0m                      &amp#27;[90m# com.playwright.saucedemo.stepdefinitions.steps.LoginSteps.user_should_see_the_dashboard_header_text(java.lang.String)&amp#27;[0m
+
+========== Address Information ==========
+Street: 3 Marshall St
+City: Irvington
+State: NJ
+Zip: 07111
+==========================================
+
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32muser print address information from &amp#27;[0m&amp#27;[32m&amp#27;[1m"${address}"&amp#27;[0m&amp#27;[32m section of the data file&amp#27;[0m &amp#27;[90m# com.playwright.saucedemo.stepdefinitions.steps.LoginSteps.user_print_address_information_from_section(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+</testsuite>
