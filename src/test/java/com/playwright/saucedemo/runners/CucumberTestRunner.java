@@ -15,7 +15,7 @@ import java.util.List;
 
 @CucumberOptions(features = "src/test/resources/feature", glue = {
         "com.playwright.saucedemo.stepdefinitions" }, plugin = { "pretty", "summary" },
-        tags = "@valid_login_from_json")
+        tags = "@regression")
 public class CucumberTestRunner extends AbstractTestNGCucumberTests {
 
     @Override

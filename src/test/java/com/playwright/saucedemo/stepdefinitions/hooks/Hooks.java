@@ -88,13 +88,24 @@ public class Hooks {
         if ("firefox".equalsIgnoreCase(browserName)) {
             browser = playwright.firefox().launch(
                     new BrowserType.LaunchOptions().setHeadless(headless));
-        } else if ("webkit".equalsIgnoreCase(browserName)) {
+        } 
+        else if ("webkit".equalsIgnoreCase(browserName)) {
             browser = playwright.webkit().launch(
                     new BrowserType.LaunchOptions().setHeadless(headless));
-        } else if ("edge".equalsIgnoreCase(browserName)) {
+        } 
+        else if ("safari".equalsIgnoreCase(browserName)) {
+            browser = playwright.webkit().launch(
+                    new BrowserType.LaunchOptions().setHeadless(headless));
+        }
+        else if ("edge".equalsIgnoreCase(browserName)) {
             browser = playwright.chromium().launch(
                     new BrowserType.LaunchOptions().setHeadless(headless).setChannel("msedge"));
-        } else {
+        } 
+        else if ("chrome".equalsIgnoreCase(browserName)) {
+            browser = playwright.chromium().launch(
+                    new BrowserType.LaunchOptions().setHeadless(headless).setChannel("chrome"));
+        }
+        else {
             // Default to chromium
             browser = playwright.chromium().launch(
                     new BrowserType.LaunchOptions().setHeadless(headless));
