@@ -77,11 +77,23 @@
         <version>3.2.5</version>
         <configuration>
           <useSystemClassLoader>true</useSystemClassLoader>
-          <includes>
-            <include>**/*Runner*.java</include>
-          </includes>
+          <!-- Let the test runner pick up the environment -->
+          <systemPropertyVariables>
+            <env>${env}</env>
+          </systemPropertyVariables>
+
+          <!-- Execute TestNG via the correct suite XML based on -Denv=... -->
+          <suiteXmlFiles>
+            <suiteXmlFile>src/test/resources/config/testng-run-${env}.xml</suiteXmlFile>
+          </suiteXmlFiles>
+
+
+
+
+
         </configuration>
       </plugin>
+
 
       <!-- Ensure source/test roots are correct for IDEs -->
       <plugin>
